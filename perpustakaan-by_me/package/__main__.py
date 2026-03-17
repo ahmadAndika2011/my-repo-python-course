@@ -1,0 +1,1 @@
+print("Folder package ini berisi file-file untuk mempermudah proses CRUD")

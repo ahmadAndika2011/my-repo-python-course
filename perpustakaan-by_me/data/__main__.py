@@ -1,0 +1,1 @@
+print("Fungsi Folder data untuk menyimpan hasil Input dan Update dari Admin")
